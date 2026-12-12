@@ -1,0 +1,6 @@
+{
+  "name": "PredictIQ",
+  "description": "Predict Before It Breaks. AI-powered predictive maintenance platform with anomaly detection, failure-risk scoring, smart alerts, and feedback-driven model retraining.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
